@@ -1,12 +1,12 @@
 [package]
 name = "bb8-tiberius"
-version = "0.16.0"
+version = "0.17.0"
 authors = ["Jacob Brown <kardeiz@gmail.com>"]
 edition = "2018"
 readme = "README.md"
 license = "MIT"
 description = "bb8 connection manager for Tiberius"
-repository = "https://github.com/kardeiz/bb8-tiberius"
+repository = "https://github.com/lanklaas/bb8-tiberius/tree/patched-tiberius"
 keywords = ["mssql", "tiberius", "database", "pool"]
 
 [dependencies]
