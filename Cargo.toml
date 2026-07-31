@@ -1,6 +1,6 @@
 [package]
 name = "bb8-tiberius"
-version = "0.17.0"
+version = "0.18.0"
 authors = ["Jacob Brown <kardeiz@gmail.com>"]
 edition = "2018"
 readme = "README.md"
@@ -10,7 +10,7 @@ repository = "https://github.com/lanklaas/bb8-tiberius/tree/patched-tiberius"
 keywords = ["mssql", "tiberius", "database", "pool"]
 
 [dependencies]
-tiberius = { version = "0.13", default-features = false, registry = "meuse" }
+tiberius = { version = "0.14", default-features = false, registry = "meuse" }
 bb8 = "0.9"
 thiserror = "1.0.23"
 tokio = { version = "1.1.0", features = ["net"], optional = true }
